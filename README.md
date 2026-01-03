@@ -1,6 +1,4 @@
 # 💫 About Me:
-<br><br>Curious, self-driven learner building real-world projects<br><br>Hands-on with Ract.js,Node.js, Express.js, REST APIs, JWT authentication,Agentic AI,Oracle ,MySQL,Bootstrap,CSS,HTML<br><br><br>Comfortable with backend fundamentals: CRUD, middleware, secure APIs<br><br>Actively sharpening problem-solving and system thinking<br><br>Seeking opportunities to turn learning into impact<br><br><br>Key principle:<br>Don’t say “no experience”. Say “in execution mode.”<br>
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mitesh-wani-472518309) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/MiteshWani4643) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:miteshwani4643@gmail.com) 
